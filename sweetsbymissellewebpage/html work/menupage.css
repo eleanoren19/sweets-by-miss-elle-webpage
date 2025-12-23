@@ -1,0 +1,209 @@
+@font-face {
+    font-family: newyork ;
+    src: url(NewYork\ PERSONAL\ USE.otf);
+}
+
+@font-face {
+    font-family: aprilliya ;
+    src: url(Aprilliya.ttf)
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: #FFFDF6;
+    font-family: newyork;
+}
+
+
+body{
+    height: 100vh;
+    width: 100%;
+    background-color: #FFFDF6;
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+nav{
+   display: flex;
+   align-items: center;
+   justify-content: space-between; 
+   padding: 40px;
+   padding-left: 10%;
+   padding-right: 10%;
+}
+
+.logo{
+    color: #CF4E62;
+    font-size: 28px;
+}
+
+nav ul {
+    padding-right: 100px;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 10px;
+
+}
+
+nav ul li a{
+    color: #CF4E62;
+    text-decoration: none;
+    font-size: bold;
+
+
+}
+
+nav ul li a:hover{
+    color: #da7080;
+    transition: .3s;
+}
+
+button{
+    border: none;
+    background: #FFD5D2;
+    padding: 12px 30px;
+    border-radius: 30px;
+    color: black;
+    font-size: 14px;
+    transition: .4s;
+}
+
+button:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+}
+
+button a{
+    text-decoration: none;
+    color: black;
+    background: none;
+}
+
+a.logo2{
+    text-decoration: none;
+    color: #CF4E62;;
+}
+
+h1.menutitle{
+    font-family: aprilliya;
+    color: rgb(103, 93, 93);
+    font-size: 80px;
+}
+
+.note{
+    font-size: 25px;
+}
+
+.menuflavors{
+    font-size: 30px;
+}
+
+.contact{
+    font-size: 20px ;
+}
+
+/*Footer*/
+
+footer{
+    background-color: #F9E2DA;
+    box-shadow: -20px -20px 50px rgba(245, 234, 234, 0.5);
+}
+
+
+.footercontainer{
+    width: 100%;
+    padding: 40px 30px 20px ;
+    box-shadow: 20px 20px 50px rgba(245, 234, 234, 0.5);
+}
+
+.socialicons{
+    display: flex;
+    justify-content: center;
+}
+
+.socialicons a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: transparent;
+    margin: 10px;
+    border-radius: 50%;
+}
+
+.socialicons a i{
+    font-size: 1.3em;
+    color: black;
+    opacity: 0.9;
+}
+
+/*hover on icons */
+
+
+.socialicons a:hover i{
+    color: black;
+    transform: 0.3s;
+    opacity: 0.5;
+}
+
+.footnav{
+    margin: 30px 0;
+}
+
+.footnav{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.footnav a{
+    color: #da7080;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 17px;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+
+.footnav a:hover{
+    opacity: 1;
+}
+
+.footerbottom{
+    background-color: transparent;
+    padding: 5px;
+    text-align: center;
+}
+
+.designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin: 0 5px;
+    color: #da7080;
+}
+
+.designclass{
+    color: #da7080;
+}
+
+.menupg{
+    display: flex;
+    justify-content: center;
+}
+
+.menuflavors{
+    padding-left: 200px;
+    padding-right: 200px;
+    padding-top: 150px;
+}
+
+img{
+    padding-top: 135px;
+}
